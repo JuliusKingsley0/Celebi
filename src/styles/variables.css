@@ -1,0 +1,20 @@
+:root {
+  --bg-primary: #070b14;
+  --bg-secondary: #111827;
+  --bg-card: rgba(255,255,255,0.05);
+
+  --accent-purple: #7c3aed;
+  --accent-cyan: #06b6d4;
+  --accent-pink: #ec4899;
+
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+
+  --radius: 20px;
+
+  --shadow:
+    0 8px 32px rgba(0,0,0,.4);
+
+  --transition:
+    0.3s ease;
+}
